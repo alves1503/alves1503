@@ -1,6 +1,6 @@
 <!-- Cabeçalho -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=200&section=header&text=Henrique%20Alves&fontColor=ffffff&fontSize=54&fontAlignY=36&desc=Desenvolvedor%20de%20Software%20%E2%80%A2%20Full%20Stack%20%E2%80%A2%20Java%20%26%20Spring%20%E2%80%A2%20IA%20Generativa&descAlignY=58&descSize=16&animation=fadeIn" alt="Henrique Alves" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=200&section=header&text=Henrique%20Alves&fontColor=ffffff&fontSize=54&fontAlignY=36&desc=Desenvolvedor%20de%20Software%20-%20Full%20Stack%20-%20Java%20e%20Spring%20-%20IA%20Generativa&descAlignY=58&descSize=16" alt="Henrique Alves" />
 </p>
 
 <p align="center">
@@ -22,7 +22,7 @@
 
 ```java
 public class HenriqueAlves {
-    String local      = "Carmo do Cajuru - MG 🇧🇷";
+    String local      = "Carmo do Cajuru - MG";
     String cargo      = "Assistente de TI @ Lider Interiores";
     String formacao   = "Análise e Desenvolvimento de Sistemas - PUC Minas (2025-2028)";
     String[] foco     = { "Backend", "Engenharia de Software", "IA Generativa" };
