@@ -115,18 +115,18 @@ Construo aplicações **web full stack**, **APIs REST** e **integrações**, e u
 
 ---
 
-## 🐍 Meus commits viram comida
+## 👾 Meus commits viram comida
 
-<!-- Gerado automaticamente pelo workflow .github/workflows/snake.yml (atualiza a cada 12h) -->
+<!-- Gerado automaticamente pelo workflow .github/workflows/pacman.yml (atualiza a cada 12h) -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alves1503/alves1503/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alves1503/alves1503/output/github-contribution-grid-snake.svg" />
-    <img alt="Cobrinha comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/alves1503/alves1503/output/github-contribution-grid-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alves1503/alves1503/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alves1503/alves1503/output/pacman-contribution-graph.svg" />
+    <img alt="Pac-Man comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/alves1503/alves1503/output/pacman-contribution-graph.svg" />
   </picture>
 </p>
 
-<p align="center"><i>Quanto mais eu commito, mais a cobrinha come. 😄</i></p>
+<p align="center"><i>Quanto mais eu commito, mais o Pac-Man come. 😄</i></p>
 
 ---
 
