@@ -1,152 +1,135 @@
-<div align="center">
+<!-- Cabeçalho -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=200&section=header&text=Henrique%20Alves&fontColor=ffffff&fontSize=54&fontAlignY=36&desc=Desenvolvedor%20de%20Software%20%E2%80%A2%20Full%20Stack%20%E2%80%A2%20Java%20%26%20Spring%20%E2%80%A2%20IA%20Generativa&descAlignY=58&descSize=16&animation=fadeIn" alt="Henrique Alves" />
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=190&section=header&text=Henrique%20Alves&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=Software%20Developer%20-%20Full%20Stack%20-%20Java%20and%20Spring&descAlignY=60&descSize=17" width="100%" alt="Henrique Alves"/>
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=2563EB&center=true&vCenter=true&width=620&lines=Backend+com+Java+%2B+Spring+Boot+%E2%98%95;Agentes+de+IA%2C+RAG+e+embeddings+%F0%9F%A4%96;APIs+REST%2C+integra%C3%A7%C3%B5es+e+automa%C3%A7%C3%A3o+%E2%9A%99%EF%B8%8F;Estudando+arquitetura+de+software+e+AWS+%E2%98%81%EF%B8%8F" alt="Typing SVG" />
+  </a>
+</p>
 
-<a href="https://github.com/alves1503">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3200&pause=900&color=2563EB&center=true&vCenter=true&width=640&lines=APIs+REST+e+sistemas+backend;Java+%7C+Spring+Boot+%7C+Spring+AI;Agentes+de+IA+com+RAG+e+embeddings;Automacao+de+processos+e+integracoes" alt="Typing SVG"/>
-</a>
-
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/henriquedev15"><img src="https://img.shields.io/badge/LinkedIn-Henrique_Alves-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:henriquefdalves15@gmail.com"><img src="https://img.shields.io/badge/Email-Contato-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-<img src="https://img.shields.io/badge/PUC_Minas-ADS-0F172A?style=flat-square" alt="PUC Minas"/>
-<img src="https://img.shields.io/badge/Minas_Gerais-Brasil-16A34A?style=flat-square" alt="Minas Gerais"/>
-
-</div>
-
----
-
-## Sobre
-
-Desenvolvedor de Software e estudante de **Análise e Desenvolvimento de Sistemas na PUC Minas**, com atuação em **TI corporativa** na Lider Interiores.
-
-Construo **aplicações web full stack, APIs REST e integrações**, e uso **IA generativa** (RAG, embeddings e agentes) para automatizar processos e criar atendimento inteligente. Meu foco é backend e engenharia de software, com **Java, Spring Boot e arquitetura de software**, sempre com atenção a código limpo, organização e entrega de valor real.
+<p align="center">
+  <a href="https://www.linkedin.com/in/henriquedev15"><img src="https://img.shields.io/badge/LinkedIn-henriquedev15-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:henriquefdalves15@gmail.com"><img src="https://img.shields.io/badge/E--mail-Fale%20comigo-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
+  <a href="https://github.com/alves1503/portifolio-alves"><img src="https://img.shields.io/badge/Portf%C3%B3lio-al.ai-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" /></a>
+  <img src="https://komarev.com/ghpvc/?username=alves1503&style=for-the-badge&color=2563EB&label=VISITAS" alt="Visitas" />
+</p>
 
 ---
 
-## Stack
+## 👨‍💻 Sobre mim
 
-<div align="center">
+```java
+public class HenriqueAlves {
+    String local      = "Carmo do Cajuru - MG 🇧🇷";
+    String cargo      = "Assistente de TI @ Lider Interiores";
+    String formacao   = "Análise e Desenvolvimento de Sistemas - PUC Minas (2025-2028)";
+    String[] foco     = { "Backend", "Engenharia de Software", "IA Generativa" };
+    String estudando  = "Arquitetura de software, Java avançado e AWS";
+    String curiosidade = "Já rodei um LLM inteiro em CPU só pra ver os tokens/s 😅";
+}
+```
 
-**Backend**<br/>
-<img src="https://skillicons.dev/icons?i=java,spring,nodejs,express,php,laravel,py&perline=7" alt="Backend"/>
-
-**Frontend**<br/>
-<img src="https://skillicons.dev/icons?i=react,js,html,css,tailwind,bootstrap,figma&perline=7" alt="Frontend"/>
-
-**Bancos de dados**<br/>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,redis&perline=7" alt="Bancos de dados"/>
-
-**Infraestrutura e ferramentas**<br/>
-<img src="https://skillicons.dev/icons?i=docker,git,github,linux,postman,vscode,idea&perline=7" alt="Ferramentas"/>
-
-**IA generativa e automação**<br/>
-<img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square" alt="OpenAI API"/>
-<img src="https://img.shields.io/badge/Gemini_API-4285F4?style=flat-square" alt="Gemini API"/>
-<img src="https://img.shields.io/badge/Qwen-6D28D9?style=flat-square" alt="Qwen"/>
-<img src="https://img.shields.io/badge/Spring_AI-6DB33F?style=flat-square" alt="Spring AI"/>
-<img src="https://img.shields.io/badge/RAG-0F172A?style=flat-square" alt="RAG"/>
-<img src="https://img.shields.io/badge/Embeddings-0F172A?style=flat-square" alt="Embeddings"/>
-<img src="https://img.shields.io/badge/MCP-0F172A?style=flat-square" alt="MCP"/>
-<img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square" alt="Claude Code"/>
-<img src="https://img.shields.io/badge/GitHub_Copilot-24292F?style=flat-square" alt="GitHub Copilot"/>
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square" alt="n8n"/>
-<img src="https://img.shields.io/badge/Evolution_API-16A34A?style=flat-square" alt="Evolution API"/>
-
-</div>
+Construo aplicações **web full stack**, **APIs REST** e **integrações**, e uso **IA generativa** (RAG, embeddings e agentes) para automatizar processos e criar atendimento inteligente — sempre com atenção a código limpo, organização e entrega de valor real.
 
 ---
 
-## Projetos em destaque
+## 🛠️ Stack
+
+<p align="center">
+  <b>Backend</b><br/>
+  <img src="https://skillicons.dev/icons?i=java,spring,python,fastapi,nodejs,express,php,laravel&theme=dark" />
+</p>
+<p align="center">
+  <b>Frontend</b><br/>
+  <img src="https://skillicons.dev/icons?i=react,ts,js,vite,tailwind,bootstrap,html,css,figma&theme=dark" />
+</p>
+<p align="center">
+  <b>Dados & Infra</b><br/>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,redis,docker,linux,git,github,postman,aws&theme=dark" />
+</p>
+<p align="center">
+  <b>IA generativa & automação</b><br/>
+  <img src="https://img.shields.io/badge/Spring_AI-6DB33F?style=flat-square&logo=spring&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
+  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logoColor=white" />
+  <img src="https://img.shields.io/badge/RAG_%2B_Embeddings-0F172A?style=flat-square" />
+  <img src="https://img.shields.io/badge/LoRA_Fine--tuning-0F172A?style=flat-square" />
+  <img src="https://img.shields.io/badge/MCP-0F172A?style=flat-square" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
+</p>
+
+---
+
+## 🚀 Projetos em destaque
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>Alves.CRM</h3>
-      <p>CRM com agente de IA para atendimento via <b>WhatsApp</b>: responde dúvidas, qualifica leads, auxilia no agendamento de reuniões e encaminha para um humano quando necessário.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square" alt="Java"/>
-        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square" alt="Spring Boot"/>
-        <img src="https://img.shields.io/badge/React-0F172A?style=flat-square" alt="React"/>
-        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square" alt="MySQL"/>
-        <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square" alt="Redis"/>
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square" alt="Docker"/>
-      </p>
-      <p>RAG com embeddings, Redis para o contexto das conversas e base de conhecimento gerenciável.</p>
-      <a href="https://github.com/alves1503/crm-alves"><b>Ver repositório →</b></a>
+      <h3>🤖 <a href="https://github.com/alves1503/crm-alves">Alves.CRM</a></h3>
+      CRM com <b>agente de IA no WhatsApp</b>: responde dúvidas, qualifica leads, agenda reuniões e transfere para um humano quando precisa. RAG com embeddings sobre a base de conhecimento do CRM e Redis para o contexto das conversas.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+      <img src="https://img.shields.io/badge/Spring_AI-6DB33F?style=flat-square&logo=spring&logoColor=white" />
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+      <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
     </td>
     <td width="50%" valign="top">
-      <h3>Portfólio com assistente de IA (al.ai)</h3>
-      <p>Portfólio bilíngue (PT/EN) com tema claro e escuro e um <b>assistente virtual</b> que responde sobre minha trajetória e projetos usando uma base de conhecimento em Markdown.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square" alt="Node.js"/>
-        <img src="https://img.shields.io/badge/Express-24292F?style=flat-square" alt="Express"/>
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square" alt="JavaScript"/>
-        <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square" alt="OpenAI"/>
-      </p>
-      <p>Recuperação de contexto, validação de entradas, rate limiting e endpoint de monitoramento.</p>
-      <a href="https://github.com/alves1503/portifolio-alves"><b>Ver repositório →</b></a>
+      <h3>🧠 <a href="https://github.com/alves1503/alchat">ALCHAT</a></h3>
+      Assistente estilo ChatGPT rodando <b>LLM local (Qwen3-0.6B) em CPU</b>, com streaming e métricas de tokens/s. RAG sobre PDFs no Qdrant e <b>fine-tuning LoRA</b> com avaliação base vs. ajustado.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+      <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square" />
+      <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>Chatbot inteligente para atendimento</h3>
-      <p>Aplicação full stack com chat em tempo real, integração com a <b>Gemini API</b>, catálogo de produtos em banco de dados e documentação Swagger.</p>
-      <p>
-        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square" alt="PHP"/>
-        <img src="https://img.shields.io/badge/React-0F172A?style=flat-square" alt="React"/>
-        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square" alt="MySQL"/>
-        <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square" alt="Swagger"/>
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square" alt="Docker"/>
-      </p>
-      <p>Arquitetura clara, API REST documentada e ambiente completo com Docker.</p>
-      <a href="https://github.com/alves1503/chat-product-php"><b>Ver repositório →</b></a>
+      <h3>💼 <a href="https://github.com/alves1503/portifolio-alves">Portfólio + al.ai</a></h3>
+      Portfólio bilíngue (PT/EN) com <b>assistente virtual baseado em RAG</b> que responde sobre minha trajetória. API própria com validação, rate limiting e endpoint de monitoramento.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+      <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
+      <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
     </td>
     <td width="50%" valign="top">
-      <h3>Chatbot WhatsApp: n8n + Evolution API</h3>
-      <p>Workflow de <b>atendimento automático via WhatsApp</b> com IA, orquestrado no n8n e integrado ao WhatsApp pela Evolution API.</p>
-      <p>
-        <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square" alt="n8n"/>
-        <img src="https://img.shields.io/badge/Evolution_API-16A34A?style=flat-square" alt="Evolution API"/>
-        <img src="https://img.shields.io/badge/Qwen_Cloud-6D28D9?style=flat-square" alt="Qwen Cloud"/>
-        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square" alt="MySQL"/>
-        <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square" alt="PostgreSQL"/>
-        <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square" alt="Redis"/>
-        <img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square" alt="Docker Compose"/>
-      </p>
-      <p>MySQL para os dados do sistema, PostgreSQL e Redis para a Evolution API, tudo em containers.</p>
-      <a href="https://github.com/alves1503/nexchat-evolution"><b>Ver repositório →</b></a>
+      <h3>💬 <a href="https://github.com/alves1503/nexchat-evolution">NexChat: n8n + Evolution API</a></h3>
+      Atendimento automático via WhatsApp com IA, orquestrado no <b>n8n</b>, com toda a infraestrutura (MySQL, PostgreSQL, Redis) em containers.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+      <img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square&logo=docker&logoColor=white" />
     </td>
   </tr>
 </table>
 
----
-
-## Atividade
-
-<div align="center">
-
-<img src="https://ghchart.rshah.org/2563EB/alves1503" alt="Gráfico de contribuições" width="90%"/>
-
-<br/><br/>
-
-<a href="https://github.com/alves1503?tab=followers"><img src="https://img.shields.io/github/followers/alves1503?style=flat-square&logo=github&color=2563EB" alt="Seguidores"/></a>
-<a href="https://github.com/alves1503/crm-alves"><img src="https://img.shields.io/github/last-commit/alves1503/crm-alves?style=flat-square&color=2563EB&label=%C3%BAltimo%20commit%20(CRM)" alt="Último commit"/></a>
-
-</div>
+<p align="center">
+  <a href="https://github.com/alves1503?tab=repositories"><img src="https://img.shields.io/badge/Ver%20todos%20os%20reposit%C3%B3rios-0F172A?style=for-the-badge&logo=github&logoColor=white" /></a>
+</p>
 
 ---
 
-## Contato
+## 🐍 Meus commits viram comida
 
-<div align="center">
+<!-- Gerado automaticamente pelo workflow .github/workflows/snake.yml (atualiza a cada 12h) -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alves1503/alves1503/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alves1503/alves1503/output/github-contribution-grid-snake.svg" />
+    <img alt="Cobrinha comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/alves1503/alves1503/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
 
-<a href="https://www.linkedin.com/in/henriquedev15"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:henriquefdalves15@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<p align="center"><i>Quanto mais eu commito, mais a cobrinha come. 😄</i></p>
 
-<br/><br/>
+---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=100&section=footer" width="100%" alt=""/>
-
-</div>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:0F172A&height=110&section=footer" />
+</p>
