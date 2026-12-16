@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/henriquedev15"><img src="https://img.shields.io/badge/LinkedIn-henriquedev15-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:henriquefdalves15@gmail.com"><img src="https://img.shields.io/badge/E--mail-Fale%20comigo-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
-  <a href="https://github.com/alves1503/portifolio-alves"><img src="https://img.shields.io/badge/Portf%C3%B3lio-al.ai-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" /></a>
+  <a href="https://www.alves-dev.tech/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-al.ai-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" /></a>
   <img src="https://komarev.com/ghpvc/?username=alves1503&style=for-the-badge&color=2563EB&label=VISITAS" alt="Visitas" />
 </p>
 
